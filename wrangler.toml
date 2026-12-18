@@ -1,0 +1,16 @@
+name = "alledjes-api"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "alledjes-media"
+
+[ai]
+binding = "AI"
+
+[vars]
+# Adresse(s) de ton site, séparées par des virgules (sans / à la fin)
+ALLOWED_ORIGINS = "https://alledjes.pages.dev"
+
+# Secret à ajouter avec :  npx wrangler secret put NHOST_JWT_SECRET

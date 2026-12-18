@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16120f">
+<meta name="description" content="Allédjes : montre ton talent, apprends, relève des défis et rencontre d’autres jeunes créateurs.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Allédjes">
+<title>Allédjes 2.0 — Ton talent, ton univers</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="boot" class="boot"><div class="spin"></div></div>
+
+<main id="landing" class="landing" hidden>
+  <div class="land-in">
+    <div class="logo big">A</div>
+    <h1>Allédjes</h1>
+    <p class="tagline">Ton talent mérite sa place.</p>
+    <ul class="perks">
+      <li><b>📸</b> Partage photos, vidéos et sons</li>
+      <li><b>🎓</b> Apprends avec de vraies leçons</li>
+      <li><b>⚡</b> Relève des défis créatifs</li>
+      <li><b>🤝</b> Rencontre d’autres jeunes créateurs</li>
+    </ul>
+    <button class="btn big block" data-act="login">Continuer avec Google</button>
+    <p class="muted small">Réservé aux 15–25 ans. Tu choisis ton pseudo à la première connexion.</p>
+    <p class="msg err" id="land-msg"></p>
+  </div>
+</main>
+
+<div id="shell" hidden>
+  <header class="top">
+    <a class="brand" href="#/home"><span class="logo">A</span><span>Allédjes</span></a>
+    <div class="top-r">
+      <button class="btn ghost sm" id="hd-install" data-act="install" hidden>Installer</button>
+      <a class="icon-btn rel" href="#/messages" aria-label="Messages"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg><span class="badge" id="hd-badge" hidden></span></a>
+      <a href="#/profile" id="hd-av" aria-label="Mon profil"></a>
+    </div>
+  </header>
+  <div id="view" class="view"></div>
+  <nav class="tabbar" aria-label="Navigation">
+    <a href="#/home" data-tab="home"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg><span>Accueil</span></a>
+    <a href="#/shorts" data-tab="shorts"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z"/></svg><span>Shorts</span></a>
+    <button class="create" data-act="compose" aria-label="Créer une publication"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    <a href="#/friends" data-tab="friends" class="rel"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 20v-1a4 4 0 00-3-3.9M16 4.1a3.5 3.5 0 010 6.8"/></svg><span>Amis</span><i class="badge" id="tb-friends-badge" hidden></i></a>
+    <a href="#/explore" data-tab="explore"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Explorer</span></a>
+  </nav>
+</div>
+
+<div id="sheetwrap" hidden><div class="scrim"></div><div class="sheet"><button class="icon-btn sheet-x" data-act="close" aria-label="Fermer"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="sheetbody"></div></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/lessons.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/app.js"></script>
+<script src="js/app2.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>
